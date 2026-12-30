@@ -1,6 +1,3 @@
-"""原版 TherVideo 加载后，stream = AAAA5(pipe)，逐帧调用 stream.predict(rgb)。
-输入为 512×640 的 uint8 RGB。每段视频使用独立的 pipeline 和历史。
-"""
 import numpy as np
 import torch
 from thervideo.pipeline import flow_sigmas
